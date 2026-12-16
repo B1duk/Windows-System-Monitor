@@ -1,0 +1,924 @@
+{
+  "timestamp": "2026-12-16T21:43:16.6137847+05:00",
+  "hostname": "DESKTOP-2469TGE",
+  "system": {
+    "os": "windows",
+    "platform": "Microsoft Windows 11 Enterprise",
+    "platform_version": "26H2",
+    "architecture": "amd64",
+    "uptime": 100367
+  },
+  "cpu": {
+    "usage_percent": 9.931840311587147,
+    "cores": 8,
+    "threads": 16,
+    "model": "AMD Ryzen 7 5700X 8-Core Processor",
+    "frequency_mhz": 3401
+  },
+  "memory": {
+    "total": 34282184704,
+    "used": 15325138944,
+    "free": 18957045760,
+    "used_percent": 44
+  },
+  "disks": [
+    {
+      "device": "C:",
+      "mountpoint": "C:",
+      "filesystem": "NTFS",
+      "total": 156231528448,
+      "used": 152985546752,
+      "free": 3245981696,
+      "used_percent": 97.92232609624607
+    },
+    {
+      "device": "D:",
+      "mountpoint": "D:",
+      "filesystem": "NTFS",
+      "total": 842917736448,
+      "used": 565762002944,
+      "free": 277155733504,
+      "used_percent": 67.11948016755275
+    },
+    {
+      "device": "E:",
+      "mountpoint": "E:",
+      "filesystem": "FAT32",
+      "total": 30966939648,
+      "used": 3676962816,
+      "free": 27289976832,
+      "used_percent": 11.873833377776084
+    }
+  ],
+  "networks": [
+    {
+      "name": "happ-xray",
+      "bytes_sent": 12447091,
+      "bytes_recv": 519670779,
+      "packets_sent": 207284,
+      "packets_recv": 391025
+    },
+    {
+      "name": "Ethernet",
+      "bytes_sent": 493324857,
+      "bytes_recv": 8470812979,
+      "packets_sent": 3112995,
+      "packets_recv": 8367986
+    },
+    {
+      "name": "Ethernet 2",
+      "bytes_sent": 0,
+      "bytes_recv": 0,
+      "packets_sent": 0,
+      "packets_recv": 0
+    },
+    {
+      "name": "Беспроводная сеть",
+      "bytes_sent": 0,
+      "bytes_recv": 0,
+      "packets_sent": 0,
+      "packets_recv": 0
+    },
+    {
+      "name": "Подключение по локальной сети* 9",
+      "bytes_sent": 0,
+      "bytes_recv": 0,
+      "packets_sent": 0,
+      "packets_recv": 0
+    },
+    {
+      "name": "Подключение по локальной сети* 10",
+      "bytes_sent": 0,
+      "bytes_recv": 0,
+      "packets_sent": 0,
+      "packets_recv": 0
+    },
+    {
+      "name": "Сетевое подключение Bluetooth",
+      "bytes_sent": 0,
+      "bytes_recv": 0,
+      "packets_sent": 0,
+      "packets_recv": 0
+    },
+    {
+      "name": "Loopback Pseudo-Interface 1",
+      "bytes_sent": 0,
+      "bytes_recv": 0,
+      "packets_sent": 0,
+      "packets_recv": 0
+    },
+    {
+      "name": "vEthernet (WSL (Hyper-V firewall))",
+      "bytes_sent": 14777,
+      "bytes_recv": 8650,
+      "packets_sent": 93,
+      "packets_recv": 91
+    }
+  ],
+  "processes": [
+    {
+      "pid": 960,
+      "name": "amdow.exe",
+      "cpu_percent": 0.0009505265180609404,
+      "memory_bytes": 2424832
+    },
+    {
+      "pid": 1112,
+      "name": "firefox.exe",
+      "cpu_percent": 4.2409802311911315,
+      "memory_bytes": 123572224
+    },
+    {
+      "pid": 1976,
+      "name": "wsl.exe",
+      "cpu_percent": 0.0009877781488954233,
+      "memory_bytes": 8994816
+    },
+    {
+      "pid": 2008,
+      "name": "Docker Desktop.exe",
+      "cpu_percent": 0.9990936260274528,
+      "memory_bytes": 152772608
+    },
+    {
+      "pid": 2632,
+      "name": "cagent.exe",
+      "cpu_percent": 0.027517195587508685,
+      "memory_bytes": 41766912
+    },
+    {
+      "pid": 2756,
+      "name": "RtkAudUService64.exe",
+      "cpu_percent": 0.007394175536660537,
+      "memory_bytes": 17256448
+    },
+    {
+      "pid": 3256,
+      "name": "Docker Desktop.exe",
+      "cpu_percent": 0.014723306188319484,
+      "memory_bytes": 54661120
+    },
+    {
+      "pid": 3312,
+      "name": "Code.exe",
+      "cpu_percent": 0.10821825478183128,
+      "memory_bytes": 113573888
+    },
+    {
+      "pid": 3480,
+      "name": "msedgewebview2.exe",
+      "cpu_percent": 0.02898623236642697,
+      "memory_bytes": 113729536
+    },
+    {
+      "pid": 3568,
+      "name": "dllhost.exe",
+      "cpu_percent": 0.1617102933476374,
+      "memory_bytes": 12242944
+    },
+    {
+      "pid": 3684,
+      "name": "firefox.exe",
+      "cpu_percent": 11.249421101039566,
+      "memory_bytes": 647704576
+    },
+    {
+      "pid": 3952,
+      "name": "XboxPcAppFT.exe",
+      "cpu_percent": 0.004460328813355113,
+      "memory_bytes": 38477824
+    },
+    {
+      "pid": 4352,
+      "name": "firefox.exe",
+      "cpu_percent": 0.02858703283001762,
+      "memory_bytes": 47341568
+    },
+    {
+      "pid": 4548,
+      "name": "conhost.exe",
+      "cpu_percent": 0.0015159588425060157,
+      "memory_bytes": 1794048
+    },
+    {
+      "pid": 4612,
+      "name": "cmd.exe",
+      "cpu_percent": 0.0007602938825210415,
+      "memory_bytes": 2408448
+    },
+    {
+      "pid": 4708,
+      "name": "AMDInstallManager.exe",
+      "cpu_percent": 0.054971809390484364,
+      "memory_bytes": 8462336
+    },
+    {
+      "pid": 4924,
+      "name": "uTorrentClients.exe",
+      "cpu_percent": 0.08958136315575467,
+      "memory_bytes": 21032960
+    },
+    {
+      "pid": 5072,
+      "name": "firefox.exe",
+      "cpu_percent": 0.15096235621448706,
+      "memory_bytes": 93581312
+    },
+    {
+      "pid": 5372,
+      "name": "firefox.exe",
+      "cpu_percent": 0.011496971505575928,
+      "memory_bytes": 56594432
+    },
+    {
+      "pid": 5428,
+      "name": "dllhost.exe",
+      "cpu_percent": 0.003949842826451265,
+      "memory_bytes": 13000704
+    },
+    {
+      "pid": 5668,
+      "name": "Code.exe",
+      "cpu_percent": 0.0037177892727762334,
+      "memory_bytes": 100540416
+    },
+    {
+      "pid": 5868,
+      "name": "svchost.exe",
+      "cpu_percent": 0.05984650850930597,
+      "memory_bytes": 43864064
+    },
+    {
+      "pid": 5872,
+      "name": "opencode.exe",
+      "cpu_percent": 0.49445376598039614,
+      "memory_bytes": 264937472
+    },
+    {
+      "pid": 5952,
+      "name": "AnyDesk.exe",
+      "cpu_percent": 0.0010900597504875844,
+      "memory_bytes": 15847424
+    },
+    {
+      "pid": 6384,
+      "name": "svchost.exe",
+      "cpu_percent": 0.023675787969349812,
+      "memory_bytes": 42991616
+    },
+    {
+      "pid": 6460,
+      "name": "com.docker.backend.exe",
+      "cpu_percent": 3.804445496191742,
+      "memory_bytes": 199024640
+    },
+    {
+      "pid": 6508,
+      "name": "msedgewebview2.exe",
+      "cpu_percent": 0.0005683684191417242,
+      "memory_bytes": 16142336
+    },
+    {
+      "pid": 6964,
+      "name": "conhost.exe",
+      "cpu_percent": 0.000988046710803977,
+      "memory_bytes": 10764288
+    },
+    {
+      "pid": 7180,
+      "name": "ShellHost.exe",
+      "cpu_percent": 0.0047348708868139786,
+      "memory_bytes": 48316416
+    },
+    {
+      "pid": 7428,
+      "name": "AMDRSSrcExt.exe",
+      "cpu_percent": 0.005322894722225869,
+      "memory_bytes": 7000064
+    },
+    {
+      "pid": 7492,
+      "name": "firefox.exe",
+      "cpu_percent": 0.008870124410437996,
+      "memory_bytes": 42164224
+    },
+    {
+      "pid": 7652,
+      "name": "uTorrentClients.exe",
+      "cpu_percent": 0.0032216553585379024,
+      "memory_bytes": 5115904
+    },
+    {
+      "pid": 7992,
+      "name": "figma_agent.exe",
+      "cpu_percent": 0.3359969180012068,
+      "memory_bytes": 23101440
+    },
+    {
+      "pid": 8128,
+      "name": "conhost.exe",
+      "cpu_percent": 0.008808308836479076,
+      "memory_bytes": 7987200
+    },
+    {
+      "pid": 8140,
+      "name": "firefox.exe",
+      "cpu_percent": 0.007000573745742457,
+      "memory_bytes": 37793792
+    },
+    {
+      "pid": 8172,
+      "name": "audiodg.exe",
+      "cpu_percent": 5.297605719707681,
+      "memory_bytes": 29327360
+    },
+    {
+      "pid": 8444,
+      "name": "msedgewebview2.exe",
+      "cpu_percent": 0.011367989315562608,
+      "memory_bytes": 71786496
+    },
+    {
+      "pid": 8728,
+      "name": "conhost.exe",
+      "cpu_percent": 0.0034697908267004745,
+      "memory_bytes": 7512064
+    },
+    {
+      "pid": 8760,
+      "name": "wslhost.exe",
+      "cpu_percent": 0.002964087650877523,
+      "memory_bytes": 12873728
+    },
+    {
+      "pid": 8796,
+      "name": "StartMenuExperienceHost.exe",
+      "cpu_percent": 0.07198134514801903,
+      "memory_bytes": 137302016
+    },
+    {
+      "pid": 8840,
+      "name": "RuntimeBroker.exe",
+      "cpu_percent": 0.0013263130248811266,
+      "memory_bytes": 14286848
+    },
+    {
+      "pid": 8848,
+      "name": "svchost.exe",
+      "cpu_percent": 0,
+      "memory_bytes": 7692288
+    },
+    {
+      "pid": 9228,
+      "name": "conhost.exe",
+      "cpu_percent": 0.002964180402565934,
+      "memory_bytes": 10756096
+    },
+    {
+      "pid": 9516,
+      "name": "wsl.exe",
+      "cpu_percent": 0.0029634027204301356,
+      "memory_bytes": 13832192
+    },
+    {
+      "pid": 9608,
+      "name": "wslrelay.exe",
+      "cpu_percent": 0.0019752796342808274,
+      "memory_bytes": 12259328
+    },
+    {
+      "pid": 9884,
+      "name": "com.docker.backend.exe",
+      "cpu_percent": 0.048904370498909465,
+      "memory_bytes": 63827968
+    },
+    {
+      "pid": 9988,
+      "name": "SecurityHealthSystray.exe",
+      "cpu_percent": 0.00018956350147134016,
+      "memory_bytes": 13529088
+    },
+    {
+      "pid": 10260,
+      "name": "Docker Desktop.exe",
+      "cpu_percent": 1.140400525048,
+      "memory_bytes": 152289280
+    },
+    {
+      "pid": 10356,
+      "name": "OpenConsole.exe",
+      "cpu_percent": 0.017335918457242295,
+      "memory_bytes": 11603968
+    },
+    {
+      "pid": 10368,
+      "name": "dllhost.exe",
+      "cpu_percent": 0.0007833028477137153,
+      "memory_bytes": 14061568
+    },
+    {
+      "pid": 10608,
+      "name": "conhost.exe",
+      "cpu_percent": 0.0006849673154092405,
+      "memory_bytes": 7593984
+    },
+    {
+      "pid": 10704,
+      "name": "gopls.exe",
+      "cpu_percent": 1.4537697131697094,
+      "memory_bytes": 308604928
+    },
+    {
+      "pid": 10768,
+      "name": "SystemSettings.exe",
+      "cpu_percent": 0.04537044688341562,
+      "memory_bytes": 2043904
+    },
+    {
+      "pid": 10836,
+      "name": "Code.exe",
+      "cpu_percent": 0.08972546726058821,
+      "memory_bytes": 95608832
+    },
+    {
+      "pid": 10888,
+      "name": "firefox.exe",
+      "cpu_percent": 0.022011107239542166,
+      "memory_bytes": 50987008
+    },
+    {
+      "pid": 10984,
+      "name": "firefox.exe",
+      "cpu_percent": 0.06766596844229972,
+      "memory_bytes": 86847488
+    },
+    {
+      "pid": 11116,
+      "name": "conhost.exe",
+      "cpu_percent": 0.0009828091843769502,
+      "memory_bytes": 7933952
+    },
+    {
+      "pid": 11144,
+      "name": "CPUMetricsServer.exe",
+      "cpu_percent": 0.0009499697032847279,
+      "memory_bytes": 4190208
+    },
+    {
+      "pid": 11312,
+      "name": "Code.exe",
+      "cpu_percent": 0.24718279483963948,
+      "memory_bytes": 128884736
+    },
+    {
+      "pid": 11464,
+      "name": "firefox.exe",
+      "cpu_percent": 6.1805347933754815,
+      "memory_bytes": 715816960
+    },
+    {
+      "pid": 11620,
+      "name": "firefox.exe",
+      "cpu_percent": 0.681914146782635,
+      "memory_bytes": 276959232
+    },
+    {
+      "pid": 11628,
+      "name": "gopls.exe",
+      "cpu_percent": 0.015421499881943346,
+      "memory_bytes": 22007808
+    },
+    {
+      "pid": 11724,
+      "name": "explorer.exe",
+      "cpu_percent": 0.7060599656684963,
+      "memory_bytes": 344494080
+    },
+    {
+      "pid": 12080,
+      "name": "msedgewebview2.exe",
+      "cpu_percent": 0.0015157183970104125,
+      "memory_bytes": 23654400
+    },
+    {
+      "pid": 12160,
+      "name": "svchost.exe",
+      "cpu_percent": 0.018181136151866017,
+      "memory_bytes": 31821824
+    },
+    {
+      "pid": 12280,
+      "name": "copilot-runtime.exe",
+      "cpu_percent": 0.015754158472596685,
+      "memory_bytes": 51183616
+    },
+    {
+      "pid": 12320,
+      "name": "taskhostw.exe",
+      "cpu_percent": 0.010605736028500854,
+      "memory_bytes": 21581824
+    },
+    {
+      "pid": 12564,
+      "name": "Telegram.exe",
+      "cpu_percent": 1.4346591023985042,
+      "memory_bytes": 299622400
+    },
+    {
+      "pid": 12584,
+      "name": "Happ.exe",
+      "cpu_percent": 0.6589529803917408,
+      "memory_bytes": 112435200
+    },
+    {
+      "pid": 12632,
+      "name": "Code.exe",
+      "cpu_percent": 0.000342399037131746,
+      "memory_bytes": 31498240
+    },
+    {
+      "pid": 12656,
+      "name": "Docker Desktop.exe",
+      "cpu_percent": 0.27090405613514984,
+      "memory_bytes": 169279488
+    },
+    {
+      "pid": 12676,
+      "name": "powershell.exe",
+      "cpu_percent": 0.5674693206117137,
+      "memory_bytes": 88129536
+    },
+    {
+      "pid": 12960,
+      "name": "Code.exe",
+      "cpu_percent": 0.36439043007399363,
+      "memory_bytes": 228884480
+    },
+    {
+      "pid": 13180,
+      "name": "RuntimeBroker.exe",
+      "cpu_percent": 0.002142612762077511,
+      "memory_bytes": 12836864
+    },
+    {
+      "pid": 13188,
+      "name": "firefox.exe",
+      "cpu_percent": 25.694277887156133,
+      "memory_bytes": 246427648
+    },
+    {
+      "pid": 13732,
+      "name": "firefox.exe",
+      "cpu_percent": 0.009208198093659224,
+      "memory_bytes": 45436928
+    },
+    {
+      "pid": 13840,
+      "name": "SearchHost.exe",
+      "cpu_percent": 0.04110511148571768,
+      "memory_bytes": 109924352
+    },
+    {
+      "pid": 14196,
+      "name": "cncmd.exe",
+      "cpu_percent": 0.00038014571315090733,
+      "memory_bytes": 1687552
+    },
+    {
+      "pid": 14348,
+      "name": "firefox.exe",
+      "cpu_percent": 0.0062448765704757846,
+      "memory_bytes": 21692416
+    },
+    {
+      "pid": 14436,
+      "name": "Code.exe",
+      "cpu_percent": 0.0059484832781119415,
+      "memory_bytes": 105738240
+    },
+    {
+      "pid": 14840,
+      "name": "jucheck.exe",
+      "cpu_percent": 0.003936178238723834,
+      "memory_bytes": 20914176
+    },
+    {
+      "pid": 14868,
+      "name": "firefox.exe",
+      "cpu_percent": 4.536554291292266,
+      "memory_bytes": 383664128
+    },
+    {
+      "pid": 14956,
+      "name": "conhost.exe",
+      "cpu_percent": 0.0005703108403260668,
+      "memory_bytes": 2187264
+    },
+    {
+      "pid": 15120,
+      "name": "Code.exe",
+      "cpu_percent": 0.10581502966145218,
+      "memory_bytes": 115224576
+    },
+    {
+      "pid": 15252,
+      "name": "jusched.exe",
+      "cpu_percent": 0.0011378396556189813,
+      "memory_bytes": 17006592
+    },
+    {
+      "pid": 15332,
+      "name": "Code.exe",
+      "cpu_percent": 1.2753307736185193,
+      "memory_bytes": 155774976
+    },
+    {
+      "pid": 15448,
+      "name": "ApplicationFrameHost.exe",
+      "cpu_percent": 0.0049543377736450765,
+      "memory_bytes": 48713728
+    },
+    {
+      "pid": 15508,
+      "name": "wsl.exe",
+      "cpu_percent": 0.0009877774779226028,
+      "memory_bytes": 9003008
+    },
+    {
+      "pid": 15896,
+      "name": "Code.exe",
+      "cpu_percent": 0.005636289768953537,
+      "memory_bytes": 96288768
+    },
+    {
+      "pid": 15960,
+      "name": "Code.exe",
+      "cpu_percent": 0.009564038276473334,
+      "memory_bytes": 125329408
+    },
+    {
+      "pid": 16128,
+      "name": "conhost.exe",
+      "cpu_percent": 0.0029640734860550107,
+      "memory_bytes": 10752000
+    },
+    {
+      "pid": 16240,
+      "name": "TextInputHost.exe",
+      "cpu_percent": 0.06580941694683147,
+      "memory_bytes": 130932736
+    },
+    {
+      "pid": 16248,
+      "name": "RuntimeBroker.exe",
+      "cpu_percent": 0.04811562235016024,
+      "memory_bytes": 45154304
+    },
+    {
+      "pid": 16332,
+      "name": "node.exe",
+      "cpu_percent": 0.003789788140840797,
+      "memory_bytes": 12328960
+    },
+    {
+      "pid": 16440,
+      "name": "crashhelper.exe",
+      "cpu_percent": 0.0006568536549960281,
+      "memory_bytes": 9658368
+    },
+    {
+      "pid": 16652,
+      "name": "wsl.exe",
+      "cpu_percent": 0.3556080922641252,
+      "memory_bytes": 13705216
+    },
+    {
+      "pid": 16940,
+      "name": "RuntimeBroker.exe",
+      "cpu_percent": 0.0013458473202086498,
+      "memory_bytes": 23580672
+    },
+    {
+      "pid": 16984,
+      "name": "wslhost.exe",
+      "cpu_percent": 0.001976086477202753,
+      "memory_bytes": 12754944
+    },
+    {
+      "pid": 17360,
+      "name": "RadeonSoftware.exe",
+      "cpu_percent": 0.07903042532432203,
+      "memory_bytes": 46616576
+    },
+    {
+      "pid": 17412,
+      "name": "Code.exe",
+      "cpu_percent": 0.02328340227197468,
+      "memory_bytes": 50548736
+    },
+    {
+      "pid": 17712,
+      "name": "DefenderSessionHelper.exe",
+      "cpu_percent": 0.0009469074278322255,
+      "memory_bytes": 6017024
+    },
+    {
+      "pid": 17776,
+      "name": "msedgewebview2.exe",
+      "cpu_percent": 0.007578543242117003,
+      "memory_bytes": 44933120
+    },
+    {
+      "pid": 18220,
+      "name": "sihost.exe",
+      "cpu_percent": 0.05757346493478502,
+      "memory_bytes": 50130944
+    },
+    {
+      "pid": 18764,
+      "name": "uTorrentClients.exe",
+      "cpu_percent": 0.005685289637312351,
+      "memory_bytes": 5521408
+    },
+    {
+      "pid": 19292,
+      "name": "msedgewebview2.exe",
+      "cpu_percent": 0.004736589526323127,
+      "memory_bytes": 59502592
+    },
+    {
+      "pid": 19312,
+      "name": "conhost.exe",
+      "cpu_percent": 0.00038014726123049677,
+      "memory_bytes": 1777664
+    },
+    {
+      "pid": 19432,
+      "name": "firefox.exe",
+      "cpu_percent": 0.003213882032778118,
+      "memory_bytes": 25436160
+    },
+    {
+      "pid": 19884,
+      "name": "firefox.exe",
+      "cpu_percent": 40.42702893533425,
+      "memory_bytes": 535965696
+    },
+    {
+      "pid": 20048,
+      "name": "ctfmon.exe",
+      "cpu_percent": 0.1991973089283742,
+      "memory_bytes": 36876288
+    },
+    {
+      "pid": 20348,
+      "name": "CrossDeviceService.exe",
+      "cpu_percent": 0.02973718231514689,
+      "memory_bytes": 83562496
+    },
+    {
+      "pid": 20792,
+      "name": "firefox.exe",
+      "cpu_percent": 0.01740801595393971,
+      "memory_bytes": 40529920
+    },
+    {
+      "pid": 21024,
+      "name": "Code.exe",
+      "cpu_percent": 1.9253306603687785,
+      "memory_bytes": 132259840
+    },
+    {
+      "pid": 21140,
+      "name": "firefox.exe",
+      "cpu_percent": 0.07883382241692408,
+      "memory_bytes": 94126080
+    },
+    {
+      "pid": 21300,
+      "name": "conhost.exe",
+      "cpu_percent": 0.0029642140644280564,
+      "memory_bytes": 10747904
+    },
+    {
+      "pid": 21340,
+      "name": "ShellExperienceHost.exe",
+      "cpu_percent": 0.00653680015378201,
+      "memory_bytes": 71135232
+    },
+    {
+      "pid": 21348,
+      "name": "wslhost.exe",
+      "cpu_percent": 0.0039519642488848586,
+      "memory_bytes": 14360576
+    },
+    {
+      "pid": 21692,
+      "name": "Code.exe",
+      "cpu_percent": 6.259245001426576,
+      "memory_bytes": 391454720
+    },
+    {
+      "pid": 21816,
+      "name": "firefox.exe",
+      "cpu_percent": 0.009526723840051201,
+      "memory_bytes": 20516864
+    },
+    {
+      "pid": 21988,
+      "name": "wslhost.exe",
+      "cpu_percent": 0,
+      "memory_bytes": 12742656
+    },
+    {
+      "pid": 22164,
+      "name": "svchost.exe",
+      "cpu_percent": 0.0028124065995348796,
+      "memory_bytes": 17645568
+    },
+    {
+      "pid": 22520,
+      "name": "AMDRSServ.exe",
+      "cpu_percent": 0.15852488842138066,
+      "memory_bytes": 9355264
+    },
+    {
+      "pid": 22584,
+      "name": "CrossDeviceResume.exe",
+      "cpu_percent": 0.00587129535874434,
+      "memory_bytes": 45125632
+    },
+    {
+      "pid": 22708,
+      "name": "firefox.exe",
+      "cpu_percent": 0.008874641706272897,
+      "memory_bytes": 42524672
+    },
+    {
+      "pid": 22720,
+      "name": "svchost.exe",
+      "cpu_percent": 0.0015150938425075452,
+      "memory_bytes": 11259904
+    },
+    {
+      "pid": 22752,
+      "name": "producer.exe",
+      "cpu_percent": 2.632599841875523,
+      "memory_bytes": 11837440
+    },
+    {
+      "pid": 23084,
+      "name": "PhoneExperienceHost.exe",
+      "cpu_percent": 0.011599190467653677,
+      "memory_bytes": 96665600
+    },
+    {
+      "pid": 23212,
+      "name": "com.docker.build.exe",
+      "cpu_percent": 0.00980440116455968,
+      "memory_bytes": 38154240
+    },
+    {
+      "pid": 23276,
+      "name": "svchost.exe",
+      "cpu_percent": 0.0015154516591697868,
+      "memory_bytes": 16830464
+    },
+    {
+      "pid": 23280,
+      "name": "svchost.exe",
+      "cpu_percent": 0.0001905711600609241,
+      "memory_bytes": 15052800
+    },
+    {
+      "pid": 23448,
+      "name": "firefox.exe",
+      "cpu_percent": 0.007889856692502755,
+      "memory_bytes": 41271296
+    },
+    {
+      "pid": 23644,
+      "name": "msrdc.exe",
+      "cpu_percent": 0.078061412581381,
+      "memory_bytes": 77987840
+    },
+    {
+      "pid": 24540,
+      "name": "MoNotificationUx.exe",
+      "cpu_percent": 0.0015088031452654247,
+      "memory_bytes": 15286272
+    },
+    {
+      "pid": 25376,
+      "name": "firefox.exe",
+      "cpu_percent": 0.03529432194838972,
+      "memory_bytes": 38039552
+    },
+    {
+      "pid": 25580,
+      "name": "firefox.exe",
+      "cpu_percent": 0.0034730826224867234,
+      "memory_bytes": 37740544
+    }
+  ]
+}
